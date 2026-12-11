@@ -3,7 +3,7 @@ dockerHub() {
 	docker login registry.hub.docker.com
 }
 ocr() {
-	curl https://raw.githubusercontent.com/davidkhala/oracle/main/container/login | bash
+	docker login container-registry.oracle.com
 }
 ocir() {
 	local username=${username:-'davidkhala@gmail.com'}
